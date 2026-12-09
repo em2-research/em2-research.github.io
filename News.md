@@ -3,6 +3,15 @@ layout: page
 title: News
 cover-img: /assets/img/9.jpg
 ---
+##### Wed, 12/09/2026
+Prof. Yang Yang has been appointed the inaugural holder of the **Dr. Robert J. Davis Early Career Professorship** at Penn State, effective December 9, 2026.
+
+Congratulations to three members of our group on their awards in the 2026 image competition at the Center for Functional Nanomaterials (CFN), Brookhaven National Laboratory:
+
+- **Lei Ding:** First place, Science category
+- **Zhiyu Zhang:** First place, Life category
+- **Yingxin Zhu:** Second place, Life category
+
 ##### Mon, 11/02/2026
 *Nuclear News* named Prof. Yang Yang to its [2026 40 Under 40 list](https://www.ans.org/news/2026-11-02/article-8544/inni-announces-the-2026-40-under-40-honorees/).
 
